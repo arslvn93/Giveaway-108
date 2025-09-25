@@ -1,32 +1,32 @@
 const config = {
   "meta": {
-    "pageTitle": "Win $400 Blue Jays Tickets - Summer Game Night Giveaway!",
-    "navBrandLogoText": "Julian Kashani",
-    "privacyPolicyLink": "https://property.ca/privacy"
+    "pageTitle": "Win $500 Fall Family Photo Shoot – Free Entry",
+    "navBrandLogoText": "Andrew Ahmed",
+    "privacyPolicyLink": "https://www.executivehomesrealty.ca/privacy-policy"
   },
   "giveaway": {
-    "heroHeadline": "Win <span class='highlight'>Free Toronto Blue Jays Tickets</span> for an Epic Summer Game Night!",
-    "heroSubheadline": "Score two premium seats to see the Toronto Blue Jays take on the Texas Rangers, valued at $400! Make your summer unforgettable with this all-star night out. Entry closes July 25th, winner picked July 29th.",
-    "heroBackgroundImageUrl": "https://salesgenius.s3.ca-central-1.amazonaws.com/giveaways/generations/3x4pjwf8h1rma0cqhn6tw7t808.jpg",
-    "promotionDates": "Enter from June 27th to July 25th, 2025 - winner announced July 29th!",
-    "endDate": "2025-07-26T03:59:00.000Z",
+    "heroHeadline": "Win <span class='highlight'>a Free Fall Family Photo Shoot</span> near Roseville!",
+    "heroSubheadline": "Get a 1-hour session. Get up to 75 edited photos. Fits 5 family members and a dog. We help pick the spot. Worth $500. Enter by Oct 31, 2025.",
+    "heroBackgroundImageUrl": "https://salesgenius.s3.ca-central-1.amazonaws.com/giveaways/generations/34g24sjjadrma0csgb2t86sgz0.jpg",
+    "promotionDates": "Enter Oct 1–31, 2025. Winner drawn Oct 31, 2025.",
+    "endDate": "2025-11-01T06:59:00.000Z",
     "heroCtaText": "Enter to Win Now!",
-    "entryFormCtaText": "Enter Game Night Draw!",
-    "name": "Blue Jays Summer Game Night Giveaway",
-    "successModalHeaderText": "You’re in the Draw!",
-    "successModalMainMessage": "Your entry for the <strong>Toronto Blue Jays Summer Game Night</strong> is in! Winner will be announced July 29th and notified by email. Good luck!",
-    "successModalEmailPrompt": "Watch your email and keep July 29th on your calendar—you could be on your way to the ballpark!"
+    "entryFormCtaText": "Enter My Family Now!",
+    "name": "Memory Makers Giveaway",
+    "successModalHeaderText": "You’re In!",
+    "successModalMainMessage": "Your entry for the Memory Makers Fall Family Photo Shoot has been submitted. We will draw the winner on Oct 31, 2025 and email them. Good luck!",
+    "successModalEmailPrompt": "Watch your inbox on Oct 31, and follow us on Facebook for the winner post."
   },
   "settings": {
     "confettiColors": [
-      "#0055A4",
-      "#003366",
-      "#FFFFFF"
+      "#FF6F00",
+      "#8D6E63",
+      "#FFD54F"
     ],
     "showCountdownInHero": true,
     "theme": "dark",
-    "primaryColorOverride": "#0055A4",
-    "secondaryColorOverride": "#FFEE58",
+    "primaryColorOverride": "",
+    "secondaryColorOverride": "",
     "ghlWebhookUrl": "https://services.leadconnectorhq.com/hooks/bJbBMjcW619cJrLUJ3kY/webhook-trigger/3yNsurfrt9oBUtRBuygb",
     "webhookUrl": "https://n8n.salesgenius.co/webhook/giveawayupdate",
     "facebookPixelId": "1057475448873422",
@@ -35,142 +35,167 @@ const config = {
   },
   "thankYouPage": {
     "pageTitle": "Thank You for Your Entry!",
-    "headerText": "🎉 ONE MORE STEP",
-    "mainMessage": "Your spot for the <strong>Toronto Blue Jays Summer Game Night</strong> is almost locked in! You've made it to the final step of the giveaway - congratulations! Now all you need to do is follow my social media accounts to officially lock in your entry and stay connected",
-    "socialPromptText": "FOLLOW BOTH TO WIN! Complete Your Entry Now"
+    "headerText": "You’re In!",
+    "mainMessage": "Your entry for the Memory Makers Fall Family Photo Shoot has been submitted. We will draw the winner on Oct 31, 2025 and email them. Good luck!",
+    "socialPromptText": "Watch your inbox on Oct 31, and follow us on Facebook for the winner post."
   },
   "prize": {
     "images": [
       {
-        "src": "https://salesgenius.s3.ca-central-1.amazonaws.com/giveaways/generations/hg2dnqs7yhrm80cqhn79nt68j8.jpg",
-        "alt": "Cheering fans at a Blue Jays baseball game"
+        "src": "https://salesgenius.s3.ca-central-1.amazonaws.com/giveaways/generations/dmr1yz5s0hrmc0csgb2thwdee0.jpg",
+        "alt": "Family smiling in a fall park with golden leaves"
       },
       {
-        "src": "https://salesgenius.s3.ca-central-1.amazonaws.com/giveaways/generations/bk4ehhbc35rmc0cqhn78wzw7t8.jpg",
-        "alt": "Couple enjoying a summer night at the Rogers Centre"
+        "src": "https://salesgenius.s3.ca-central-1.amazonaws.com/giveaways/generations/ggzq4bgn41rmc0csgb3b5z53vc.jpg",
+        "alt": "Parents and kids holding hands at sunset during photo shoot"
       },
       {
-        "src": "https://salesgenius.s3.ca-central-1.amazonaws.com/giveaways/generations/w99mghnswxrm80cqhn7bm108b0.jpg",
-        "alt": "Exciting baseball action between Toronto Blue Jays and Texas Rangers"
+        "src": "https://salesgenius.s3.ca-central-1.amazonaws.com/giveaways/generations/1zar7yknpdrma0csgb3ax2jb8w.jpg",
+        "alt": "Child hugging family dog during fall photos"
       },
       {
-        "src": "https://salesgenius.s3.ca-central-1.amazonaws.com/giveaways/generations/wzcq768e4drme0cqhn7v49g7tr.jpg",
-        "alt": "Tickets for a premier Blue Jays game experience"
+        "src": "https://salesgenius.s3.ca-central-1.amazonaws.com/giveaways/generations/51kre9esbsrmc0csgb38f4dm6m.jpg",
+        "alt": "Photographer guiding family into a relaxed pose"
       }
     ],
     "includedItems": [
       {
-        "icon": "fas fa-baseball-ball",
-        "text": "Two premium tickets to Blue Jays vs. Rangers"
+        "icon": "fas fa-camera",
+        "text": "1-hour on-location session within 60 miles of Grass Valley, CA"
       },
       {
-        "icon": "fas fa-user-friends",
-        "text": "Perfect for couples, friends, or a special family outing"
+        "icon": "fas fa-images",
+        "text": "Up to 75 edited, high‑res photos"
       },
       {
-        "icon": "fas fa-star",
-        "text": "$400 total value - for a big-time experience"
+        "icon": "fas fa-map-marker-alt",
+        "text": "Help picking the perfect spot"
       },
       {
-        "icon": "fas fa-city",
-        "text": "Catch live baseball in downtown Toronto"
+        "icon": "fas fa-users",
+        "text": "Fits up to 5 family members"
       },
       {
-        "icon": "fas fa-calendar-day",
-        "text": "Game date: Summer 2025, Texas Rangers matchup"
+        "icon": "fas fa-dog",
+        "text": "Dog friendly session"
+      },
+      {
+        "icon": "fas fa-cloud-download-alt",
+        "text": "Online gallery with easy downloads"
       }
     ],
-    "name": "Toronto Blue Jays Summer Game Night Experience",
-    "value": "$400 Value",
-    "description": "Imagine you and your favorite person cheering in the stands as the Blue Jays play live against the Texas Rangers! Feel the rush, eat ballpark snacks, and enjoy a big summer night in the city. This giveaway gets you <span class='highlight'>two premium tickets</span> for the best seats in the house. Whether it’s a fun date or a night with a friend, you’ll remember it all year long.",
-    "limitedTimeOfferText": "Summer Only - Limited Entry!",
-    "ctaButtonText": "I Want These Game Tickets!"
+    "name": "Memory Makers Fall Family Photo Shoot",
+    "value": "$500 Value",
+    "description": "Picture this: golden leaves, cozy outfits, giggles, and your pup by your side. A friendly pro guides you, so you feel calm and look great. You get a full hour of fun and real smiles. Then you get the best shots, edited and ready to share. Make photos you will love for years. Perfect for holiday cards and wall art.",
+    "limitedTimeOfferText": "Fall Only – Ends Oct 31!",
+    "ctaButtonText": "I Want This Photo Shoot!"
   },
   "howToEnter": {
     "steps": [
       {
         "icon": "fas fa-edit",
-        "title": "Fill Out the Form",
-        "description": "Enter your name and email in the quick form below—done in under 30 seconds!"
+        "title": "Fill the Quick Form",
+        "description": "Add your name and email. It takes 30 seconds."
       },
       {
-        "icon": "fas fa-question-circle",
-        "title": "Answer Simple Questions",
-        "description": "Tell us a little about who you’d bring and why you’d love this summer baseball night."
+        "icon": "fas fa-check-circle",
+        "title": "Answer 4 Short Questions",
+        "description": "Tell us about your family and home needs."
+      },
+      {
+        "icon": "fas fa-share-alt",
+        "title": "Boost Your Odds",
+        "description": "Share with a friend in Roseville or Rocklin after you enter."
       },
       {
         "icon": "fas fa-trophy",
-        "title": "Get Your Chance to Win!",
-        "description": "That’s it! Watch your inbox—winner picked July 29th."
+        "title": "Wait for the Draw",
+        "description": "We pick the winner on Oct 31 and email them."
       }
     ],
     "highlights": [
       {
-        "icon": "fas fa-clock",
-        "text": "Super quick and easy entry"
+        "icon": "fas fa-gift",
+        "text": "Free to enter"
       },
       {
-        "icon": "fas fa-gift",
-        "text": "No purchase needed"
+        "icon": "fas fa-clock",
+        "text": "30-second entry"
+      },
+      {
+        "icon": "fas fa-child",
+        "text": "Made for busy parents"
+      },
+      {
+        "icon": "fas fa-random",
+        "text": "Fair random draw"
+      },
+      {
+        "icon": "fas fa-map",
+        "text": "Local to Roseville & Rocklin"
       },
       {
         "icon": "fas fa-heart",
-        "text": "Great night out with someone special"
-      },
-      {
-        "icon": "fas fa-star",
-        "text": "Random, fair winner pick"
+        "text": "Memories that last"
       }
     ]
   },
   "rules": {
-    "finePrintText": "Please read the fine print before entering. Anyone can enter.",
+    "finePrintText": "Please read the fine print before entering. You must be 18+ and live within 60 miles of Grass Valley, CA.",
     "showTipsSection": true,
     "faq": [
       {
-        "q": "Who can enter this giveaway?",
-        "a": "Anyone 18 or older living in Ontario can enter. Couples, families, and friends are welcome!"
+        "q": "Who can enter?",
+        "a": "You must be 18+ and live within 60 miles of Grass Valley, CA. Roseville and Rocklin are included."
       },
       {
-        "q": "How will I know if I win?",
-        "a": "Winner will get an email from jk@property.ca on July 29th. Check your inbox and spam!"
+        "q": "What do I get if I win?",
+        "a": "A 1‑hour family session and up to 75 edited photos. It fits up to 5 family members. Your dog can join too."
       },
       {
-        "q": "Do I have to pay for anything?",
-        "a": "Nope—the tickets are totally free! Just show up and enjoy the game."
+        "q": "Where will photos be taken?",
+        "a": "Any spot within 60 miles of Grass Valley. Not sure? The photographer will help you pick a great place."
       },
       {
-        "q": "What if I can’t make the game?",
-        "a": "If you can’t attend, let us know so someone else can use this amazing prize."
+        "q": "What should we wear?",
+        "a": "Wear what feels good. Simple, cozy, and you. The photographer can share tips."
+      },
+      {
+        "q": "Are there extra costs?",
+        "a": "No session fee within the 60‑mile area. Any add‑on prints or extras are optional and not required."
+      },
+      {
+        "q": "Is the photographer a sponsor?",
+        "a": "No. This prize is provided by Andrew Ahmed. The photographer I use is the one who shot my engagement and wedding photos."
       }
     ],
     "tips": [
-      "Double-check your email for typos—make sure you can be reached",
-      "Think of who you'd take for this special night",
-      "Tell family and friends to enter too",
-      "Follow Julian Kashani on Instagram or Facebook for the winner post"
+      "Double-check your email so we can reach you if you win",
+      "Confirm you live within 60 miles of Grass Valley, CA",
+      "Share with a local friend to boost your odds",
+      "Follow Andrew Ahmed on Facebook for the winner post"
     ],
     "fairSelectionInfo": {
-      "title": "Fair and Random Drawing",
-      "text": "Every entry has the same fair shot! Winner is chosen by a random draw. No tricks, just luck."
+      "title": "Fair and Random Winner Selection",
+      "text": "We use a random draw tool. Every valid entry has the same chance to win. One entry per person."
     },
     "importantNotice": {
-      "title": "Watch Your Email",
-      "text": "Only the email you use here will be contacted. Be sure to check your spam, too, on July 29th."
+      "title": "Winner Notification",
+      "text": "We email the winner on Oct 31, 2025. Check your inbox and spam. We may also post on Facebook for proof."
     }
   },
   "entryForm": {
     "sharePlatforms": {
-      "facebook": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgiveaway-558.netlify.app%2Fadmin",
-      "twitter": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fgiveaway-558.netlify.app%2Fadmin&text=Win%20Toronto%20Blue%20Jays%20Tickets%20for%20an%20Epic%20Summer%20Game%20Night!"
+      "facebook": "https://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2FGiveaway-108.netlify.app",
+      "twitter": "https://twitter.com/intent/tweet?url=http%3A%2F%2FGiveaway-108.netlify.app&text=Win%20a%20Free%20Fall%20Family%20Photo%20Shoot%20near%20Roseville!%20%24500%20value."
     },
-    "subtitle": "Enter your details below for a shot at your dream Blue Jays night out!",
-    "entryCountText": "Hundreds of Toronto fans are already in—don’t miss your chance!",
-    "socialSharePrompt": "Share with your friends—make it a race to win!"
+    "subtitle": "Enter your details below for your chance to win this $500 fall family photo shoot!",
+    "entryCountText": "Entries are open now. Don’t wait—fall colors fade fast.",
+    "socialSharePrompt": "Know a local family who would love this? Share this giveaway:"
   },
   "modalQuestions": [
     {
-      "id": "q_auto_1750445840887_0",
+      "id": "q_auto_1757969005264_0",
       "questionText": "What do you like the most about your current home?",
       "options": [
         {
@@ -192,7 +217,7 @@ const config = {
       ]
     },
     {
-      "id": "q_auto_1750445840887_1",
+      "id": "q_auto_1757969005264_1",
       "questionText": "Is a move on your radar in the near future?",
       "options": [
         {
@@ -200,8 +225,8 @@ const config = {
           "text": "Yes, sometime in 2025"
         },
         {
-          "value": "Yes, in the next 1–2 years",
-          "text": "Yes, in the next 1–2 years"
+          "value": "Yes, in the next 1 - 2 years",
+          "text": "Yes, in the next 1 - 2 years"
         },
         {
           "value": "Not at the moment",
@@ -214,7 +239,7 @@ const config = {
       ]
     },
     {
-      "id": "q_auto_1750445840887_2",
+      "id": "q_auto_1757969005264_2",
       "questionText": "What’s your current housing situation?",
       "options": [
         {
@@ -238,31 +263,31 @@ const config = {
   ],
   "footerContact": {
     "social": {
-      "facebook": "https://www.facebook.com/JulianKashaniRealtor",
-      "instagram": "http://instagram.com/juliankashani"
+      "facebook": "https://www.facebook.com/Andrewabroker/",
+      "instagram": ""
     },
     "agentContact": {
-      "name": "Julian Kashani",
+      "name": "Andrew Ahmed",
       "title": "Real Estate Agent",
-      "phone": "(416) 837-7775",
-      "email": "jk@property.ca"
+      "phone": "4166554850",
+      "email": "arslan@salesgenius.co"
     },
-    "footerDisclaimer": "This giveaway is sponsored by Julian Kashani, REALTOR®, and is not sponsored by or affiliated with the Toronto Blue Jays or Texas Rangers. Winner selected at random from entries received by July 25th, 2025. Must be 18+ and an Ontario resident to enter.",
-    "organizerLogoUrl": "",
-    "secondaryLogoUrl": "",
-    "secondaryLogoAlt": "Property.Ca Brokerage Logo",
-    "organizerName": "Julian Kashani",
-    "brokerageName": "Property.Ca",
-    "address": "36 Distillery Lane Unit 500 Toronto M5A3C4",
-    "email": "jk@property.ca",
-    "phone": "(416) 837-7775",
-    "copyrightOwner": "Property.Ca"
+    "footerDisclaimer": "This giveaway is sponsored by Andrew Ahmed and EXECUTIVE HOMES REALTY INC. It is not sponsored by or affiliated with any photographer, Facebook, or Instagram. Contest runs Oct 1–31, 2025. Winner selected by random draw from eligible entries received by 11:59 PM PT on Oct 31, 2025. Must be 18+ and live within 60 miles of Grass Valley, CA to enter. One entry per person. No purchase needed. Void where prohibited.",
+    "organizerLogoUrl": "https://prod-files-secure.s3.us-west-2.amazonaws.com/8e0c10a0-da43-409c-b191-91135b7161ff/3780665a-d3ac-437b-b4a0-95065664fc6a/Office_Logo.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466X6PZDQRE%2F20250925%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20250925T204950Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEPT%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJIMEYCIQDi6wSt8uhU6Id4ukWdkyUEdvlFeWbaDFlkuATu83Dl9AIhALcHnKbwUCnCKwqvu0p7XddqpygJpoBDx9j2rl9%2FbJIvKv8DCH0QABoMNjM3NDIzMTgzODA1Igyumez2zkctHKxk6aIq3ANExops81OEBF6vv0LAEHGmyEN3S6hEFFI06Z1ao3zdxS9uidc5NYlyVgHR%2BzsSEgx1UGpQWiR6Ba4kzye90VURpq%2BsmnQGYUlToslZeia4A72iBDkEaj%2FZbcwh4tOSN71KRvD0Ah%2Bu%2BZPWJNocjf6xXAKFgw9WruN2Uwggg%2F%2FPmt33zJmdSJZOPl5ed7pvCtnHnsmfj2s6T5XjHAajzWfnxcYHzZlKmqW7C%2BSxLex%2BKZRBbjgIxudj%2B55mI7xHSRO6HkBquyMGbgpesVsl9uEV705b2JG1gN%2F8oiiccriQGK8Xu8SQx4ae0CmJvnYxVckh%2BKSFfCba6N61%2FHjjXGDtKFObRNq%2FIZ78YB8KYfPI4YQyBE8MidolPaEcalexFbR8x5V5dRNgcTSlyeH1XtJ%2FXWIn0rDERAlyX6RPV8p6e57Y8x4mHhsLWwWq5kb8r%2BqxDo4wSsxZ8mLRePRTT7o4%2FSylYQQq1zNPOI1Do8MXW8mA4hVToRhUCey8u%2BVaSMZ7RhwYbGXh12%2FSRDmdWZGpJ5487vvJzw0F%2B91KBiTo4ZyXkZIXLgUzgcz3bLijjEZ3I%2BgD%2BRgA3Jui2326N3sGsnlVLAkEVGk16u9%2FCcC4lDnsII7NbEeBrc6CTjCmu9bGBjqkAUaztv%2BahJK9oHqyd%2B7oihQW0NFg63qGMRnYnu9xqjDDgtJxxewR9RDHRM5gqNvoxXASNQQ4FDmnFh%2BGshsslcmUfg0FbVTbuxKE7PZJ29qykwXpD9pXMs%2BiNnbU8Wuo6jDOsamULhiik%2FSnRwuQGO%2F%2BslNoZlrU%2Fzsf88Q2BEA1%2FNYeVwpK0cXL5EYHLVaEL3PCyQQDVo72IYgfJ0M5r1UKPjBv",
+    "secondaryLogoUrl": "https://prod-files-secure.s3.us-west-2.amazonaws.com/8e0c10a0-da43-409c-b191-91135b7161ff/73482f1e-fecf-4dae-8733-27b38a97f827/headshot_no_bg.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466X6PZDQRE%2F20250925%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20250925T204950Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEPT%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJIMEYCIQDi6wSt8uhU6Id4ukWdkyUEdvlFeWbaDFlkuATu83Dl9AIhALcHnKbwUCnCKwqvu0p7XddqpygJpoBDx9j2rl9%2FbJIvKv8DCH0QABoMNjM3NDIzMTgzODA1Igyumez2zkctHKxk6aIq3ANExops81OEBF6vv0LAEHGmyEN3S6hEFFI06Z1ao3zdxS9uidc5NYlyVgHR%2BzsSEgx1UGpQWiR6Ba4kzye90VURpq%2BsmnQGYUlToslZeia4A72iBDkEaj%2FZbcwh4tOSN71KRvD0Ah%2Bu%2BZPWJNocjf6xXAKFgw9WruN2Uwggg%2F%2FPmt33zJmdSJZOPl5ed7pvCtnHnsmfj2s6T5XjHAajzWfnxcYHzZlKmqW7C%2BSxLex%2BKZRBbjgIxudj%2B55mI7xHSRO6HkBquyMGbgpesVsl9uEV705b2JG1gN%2F8oiiccriQGK8Xu8SQx4ae0CmJvnYxVckh%2BKSFfCba6N61%2FHjjXGDtKFObRNq%2FIZ78YB8KYfPI4YQyBE8MidolPaEcalexFbR8x5V5dRNgcTSlyeH1XtJ%2FXWIn0rDERAlyX6RPV8p6e57Y8x4mHhsLWwWq5kb8r%2BqxDo4wSsxZ8mLRePRTT7o4%2FSylYQQq1zNPOI1Do8MXW8mA4hVToRhUCey8u%2BVaSMZ7RhwYbGXh12%2FSRDmdWZGpJ5487vvJzw0F%2B91KBiTo4ZyXkZIXLgUzgcz3bLijjEZ3I%2BgD%2BRgA3Jui2326N3sGsnlVLAkEVGk16u9%2FCcC4lDnsII7NbEeBrc6CTjCmu9bGBjqkAUaztv%2BahJK9oHqyd%2B7oihQW0NFg63qGMRnYnu9xqjDDgtJxxewR9RDHRM5gqNvoxXASNQQ4FDmnFh%2BGshsslcmUfg0FbVTbuxKE7PZJ29qykwXpD9pXMs%2BiNnbU8Wuo6jDOsamULhiik%2FSnRwuQGO%2F%2BslNoZlrU%2Fzsf88Q2BEA1%2FNYeVwpK0cXL5EYHLVaEL3PCyQQDVo72IYgfJ0M5r1UKPjBv",
+    "secondaryLogoAlt": "Andrew Ahmed Headshot",
+    "organizerName": "Andrew Ahmed",
+    "brokerageName": "EXECUTIVE HOMES REALTY INC.",
+    "address": "290 TRADERS BLVD EAST #1 MISSISSAUGA, Ontario L4Z1W7",
+    "email": "arslan@salesgenius.co",
+    "phone": "4166554850",
+    "copyrightOwner": "EXECUTIVE HOMES REALTY INC."
   },
   "deploymentInfo": {
-    "repoName": "Giveaway-558",
-    "repoUrl": "https://github.com/arslvn93/Giveaway-558",
-    "netlifyUrl": "http://Giveaway-558.netlify.app",
+    "repoName": "Giveaway-108",
+    "repoUrl": "https://github.com/arslvn93/Giveaway-108",
+    "netlifyUrl": "http://Giveaway-108.netlify.app",
     "netlifyId": "",
-    "tag": "Blue Jays Giveaway"
+    "tag": "Memory Makers Giveaway"
   }
 };
